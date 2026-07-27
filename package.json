@@ -1,0 +1,29 @@
+{
+  "name": "nikko",
+  "version": "1.0.0",
+  "description": "AI Agent ",
+  "homepage": "https://github.com/Joao-FelipeA/Niko#readme",
+  "bugs": {
+    "url": "https://github.com/Joao-FelipeA/Niko/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Joao-FelipeA/Niko.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "src/niko.js",
+  "scripts": {
+    "start": "node ./src/niko.js",
+    "start:calendar-mcp": "node ./src/mcp/calendarServer.js",
+    "start:nutricao-mcp": "node ./src/mcp/nutricaoServer.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/genai": "^2.9.0",
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "dotenv": "^17.4.2",
+    "googleapis": "^173.0.0"
+  }
+}
